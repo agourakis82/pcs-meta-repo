@@ -63,7 +63,7 @@ The memory system will help you maintain context about:
 - **Primary Target**: Nature Human Behaviour
 - **Secondary**: Scientific Reports
 - **Reproducibility**: OSF/Zenodo releases
-- **Author**: Demetrios Agourakis (ORCID: 0000-0002-8596-5097)
+- **Author**: Demetrios Agourakis (ORCID: 0009-0001-8671-8878)
 
 ## Repository Structure Context
 

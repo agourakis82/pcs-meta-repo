@@ -134,7 +134,7 @@ See the root `LICENSE` file for full terms.
 
 Developed by **Demetrios Agourakis**
 São Leopoldo Mandic / PUC-SP
-ORCID: [0000-0002-8596-5097](https://orcid.org/0000-0002-8596-5097)
+ORCID: [0009-0001-8671-8878](https://orcid.org/0009-0001-8671-8878)
 
 ---
 

@@ -1,6 +1,6 @@
 
 # PCS–Cultural Lens Pilot (Public Data Only)
-**Project Lead:** Demetrios Agourakis (ORCID: 0000-0002-8596-5097)
+**Project Lead:** Demetrios Agourakis (ORCID: 0009-0001-8671-8878)
 **Lineage:** Fractal Entropy — Psiquiatria Computacional‑Simbólica (NHB track)
 **License:** CC BY 4.0 (code: MIT)
 **Scope (Phase 1, 6–8 weeks):** Robust + exequível pilot focused on *cross‑cultural semantics* and *neuro‑linguistic correlates*, using only public datasets (SWOW; ZuCo; OpenNeuro where applicable).

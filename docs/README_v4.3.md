@@ -1,6 +1,6 @@
 # Fractal Entropy — Computational–Symbolic Psychiatry (PCS)
 
-**Owner:** Demetrios Agourakis · ORCID 0000-0002-8596-5097 · <demetrios@agourakis.med.br>
+**Owner:** Demetrios Agourakis · ORCID 0009-0001-8671-8878 · <demetrios@agourakis.med.br>
 **Current snapshot:** v2025.08.29 (PCS v4.3) · **Date:** 29 Aug 2025
 **License:** CC BY 4.0
 

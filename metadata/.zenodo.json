@@ -4,7 +4,7 @@
   "description": "Patch release focusing on data crystallization (L0→L1→L2), provenance, and reproducibility.",
   "version": "v4.3.3",
   "creators": [
-    {"name": "Chiuratto Agourakis, Demetrios", "orcid": "0000-0002-8596-5097"},
+    {"name": "Chiuratto Agourakis, Demetrios", "orcid": "0009-0001-8671-8878"},
     {"name": "Chiuratto Agourakis, Dionisio"}
   ],
   "related_identifiers": [

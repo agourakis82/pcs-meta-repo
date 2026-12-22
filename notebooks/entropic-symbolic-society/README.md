@@ -129,7 +129,7 @@ This repository is **dual-licensed** to reflect different artifact types:
 ## Contact
 
 Email: [demetrios@agourakis.med.br](mailto:demetrios@agourakis.med.br)
-ORCID: [0000-0002-8596-5097](https://orcid.org/0000-0002-8596-5097)
+ORCID: [0009-0001-8671-8878](https://orcid.org/0009-0001-8671-8878)
 
 ---
 *Developed as part of the modular research platform “The Fractal Nature of an Entropically-Driven Society”.*

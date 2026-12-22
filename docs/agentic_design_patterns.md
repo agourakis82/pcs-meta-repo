@@ -1,6 +1,6 @@
 # Agentic Design Patterns — PCS-HELIO v4.3 (Symbolic First)
 
-**Author:** Demetrios Agourakis · ORCID 0000-0002-8596-5097  
+**Author:** Demetrios Agourakis · ORCID 0009-0001-8671-8878  
 **Collaborator (Data Science & AI):** Dionisio Chiuratto Agourakis  
 **License:** CC BY 4.0  
 **Version:** v4.3 · 2025-09-04  

@@ -12,7 +12,7 @@
 ### **Identidade do Projeto**
 - **Nome:** Computational-Symbolic Psychiatry (PCS) Meta-Repository
 - **Versão Atual:** v4.4 (Pipeline Completo com Integração Excel)
-- **Líder:** Demetrios Agourakis (ORCID: 0000-0002-8596-5097)
+- **Líder:** Demetrios Agourakis (ORCID: 0009-0001-8671-8878)
 - **Instituição:** PUC-SP Graduate Program in Biomaterials & Regenerative Medicine
 - **Licenças:** Código (MIT) + Documentação (CC BY 4.0)
 - **DOI Conceito:** 10.5281/zenodo.16921951

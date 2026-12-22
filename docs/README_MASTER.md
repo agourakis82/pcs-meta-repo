@@ -1,7 +1,7 @@
 # 📚 Master Index — Symbolic Computational Psychiatry (PCS Project)
 
 **Author:** Demetrios Agourakis
-**ORCID:** 0000-0002-8596-5097
+**ORCID:** 0009-0001-8671-8878
 **E-mail:** Contact: [demetrios@agourakis.med.br](mailto:demetrios@agourakis.med.br)
 **GitHub:** [agourakis82](https://github.com/agourakis82)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17039429.svg)](https://doi.org/10.5281/zenodo.17039429)

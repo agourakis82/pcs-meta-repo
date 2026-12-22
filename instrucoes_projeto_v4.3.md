@@ -3,7 +3,7 @@
 **Repository standard:** canonical, auditable,
 public data only, no broken links.
 **Tags:** [Mestrado] · [Symbolic Area] · [Infrastructure]
-**Owner:** Demetrios Agourakis (ORCID 0000-0002-8596-5097)
+**Owner:** Demetrios Agourakis (ORCID 0009-0001-8671-8878)
 **Concept DOI:** 10.5281/zenodo.16533374
 
 ---

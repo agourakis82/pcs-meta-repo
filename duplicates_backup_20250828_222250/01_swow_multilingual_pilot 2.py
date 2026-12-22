@@ -1,6 +1,6 @@
 """
 PCS–Cultural Lens Pilot — Starter Script (v0.1)
-Author: Demetrios Agourakis (ORCID: 0000-0002-8596-5097)
+Author: Demetrios Agourakis (ORCID: 0009-0001-8671-8878)
 License: MIT (code), CC BY 4.0 (figures/docs)
 Lineage: Fractal Entropy — Psiquiatria Computacional‑Simbólica (NHB track)
 

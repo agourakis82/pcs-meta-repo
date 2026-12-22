@@ -4,7 +4,7 @@ authors:
   - name: "Demetrios Agourakis"
     affiliation: "PCS Project"
     email: "demetrios@agourakis.med.br"
-    orcid: "0000-0002-8596-5097"
+    orcid: "0009-0001-8671-8878"
 description: >-
   Meta-repository consolidating loaders, notebooks, and analysis for ZuCo (ET/EEG)
   and SWOW/KEC metrics, with QA automation and reproducibility scaffolding.

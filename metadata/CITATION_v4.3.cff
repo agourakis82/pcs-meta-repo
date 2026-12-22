@@ -6,7 +6,7 @@ date-released: "2025-08-29"
 authors:
   - family-names: "Agourakis"
     given-names: "Demetrios"
-    orcid: "https://orcid.org/0000-0002-8596-5097"
+    orcid: "https://orcid.org/0009-0001-8671-8878"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.TBD"
@@ -17,7 +17,7 @@ preferred-citation:
   authors:
     - family-names: "Agourakis"
       given-names: "Demetrios"
-      orcid: "https://orcid.org/0000-0002-8596-5097"
+      orcid: "https://orcid.org/0009-0001-8671-8878"
   title: "Fractal Entropy — Extended Memory: PhD & Publication Plan (Brazil)"
   year: 2025
   month: 8

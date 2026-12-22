@@ -74,7 +74,7 @@ I can create a simple file-based memory system that works with Node.js v12.
 - **Name**: PCS Meta-Repo v4.3
 - **Focus**: Computational-Symbolic Psychiatry
 - **Research**: Fractal entropy, semantic manifolds, cognitive topology
-- **Author**: Demetrios Agourakis (ORCID: 0000-0002-8596-5097)
+- **Author**: Demetrios Agourakis (ORCID: 0009-0001-8671-8878)
 
 ### **Core Datasets**
 - **SWOW**: Small World of Words (EN/ES/ZH/NL/PT)

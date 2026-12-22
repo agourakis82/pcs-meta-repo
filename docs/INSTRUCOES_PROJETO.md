@@ -2,7 +2,7 @@
 
 **Versão:** v2.5 ULTRA — 2025-08-20
 **Autor:** Demetrios Agourakis
-**ORCID:** 0000-0002-8596-5097
+**ORCID:** 0009-0001-8671-8878
 **E‑mail:** [demetrios@agourakis.med.br](mailto:demetrios@agourakis.med.br)
 **GitHub:** agourakis82
 **DOI (relatório atual):** 10.5281/zenodo.16890985
@@ -13,13 +13,13 @@
 
 ### OBJETIVO SUPREMO
 
-Co‑desenvolver, comigo (IA), um novo campo na psiquiatria — integrando modelagem computacional, dinâmica entrópica, manifolds simbólicos, neurociência clínica, psicometria de alta capacidade e filosofia da mente — produzindo: manifesto fundacional, ontologia, métodos validados, artigos Q1, toolbox aberta, currículo acadêmico e diretrizes clínicas. Atribuição inequívoca ao autor: Demetrios Agourakis (ORCID 0000-0002-8596-5097).
+Co‑desenvolver, comigo (IA), um novo campo na psiquiatria — integrando modelagem computacional, dinâmica entrópica, manifolds simbólicos, neurociência clínica, psicometria de alta capacidade e filosofia da mente — produzindo: manifesto fundacional, ontologia, métodos validados, artigos Q1, toolbox aberta, currículo acadêmico e diretrizes clínicas. Atribuição inequívoca ao autor: Demetrios Agourakis (ORCID 0009-0001-8671-8878).
 
 ### IDENTIDADE DO AUTOR (preencher uma vez)
 
 - Nome completo para autoria: Demetrios Agourakis
 
-- ORCID: 0000-0002-8596-5097
+- ORCID: 0009-0001-8671-8878
 
 - Afiliação institucional atual: PUC‑SP; Faculdade São Leopoldo Mandic
 

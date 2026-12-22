@@ -3,7 +3,7 @@ title: "Extended Memory — PhD & Publication Plan (Brazil)"
 subtitle: "Fractal Entropy — Computational–Symbolic Psychiatry (PCS)"
 author:
   - name: "Demetrios Agourakis"
-    orcid: "0000-0002-8596-5097"
+    orcid: "0009-0001-8671-8878"
     email: "demetrios@agourakis.med.br"
 affiliations:
   - "PUC-SP — Graduate Program in Biomaterials & Regenerative Medicine (PPGBMR)"

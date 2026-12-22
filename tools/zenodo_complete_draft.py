@@ -72,7 +72,7 @@ def main():
                     'type': 'personal',
                     'given_name': 'Demetrios',
                     'family_name': 'Chiuratto Agourakis',
-                    'identifiers': [{'scheme': 'orcid', 'identifier': '0000-0002-8596-5097'}]
+                    'identifiers': [{'scheme': 'orcid', 'identifier': '0009-0001-8671-8878'}]
                 }
             },
             {
